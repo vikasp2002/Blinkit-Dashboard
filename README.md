@@ -78,7 +78,7 @@ Users can dynamically filter data using:
 
 ## 📸 Dashboard Preview
 
-> Add dashboard screenshots here for better visualization.
+<img src="C:\Users\vikas\Desktop\Blinkit Dashboard\Screenshot 2026-06-17 092054.png">
 
 Example:
 
